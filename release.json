@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/shyam0001-del/mywardrobe-releases/releases/download/v1.1.1/MyWardrobe-v1.1.1.apk",
-  "notes": "Updated MyWardrobe launcher icon on deep navy background."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/shyam0001-del/mywardrobe-releases/releases/download/v1.1.2/MyWardrobe-v1.1.2.apk",
+  "notes": "Fixed Android keyboard layout, auto Fit-all launch, photo zoom viewer, scaled launcher icon, Bin/Lost/confirm-delete, All Clothes drag-to-Bin, and Hidden Private Wardrobe."
 }
